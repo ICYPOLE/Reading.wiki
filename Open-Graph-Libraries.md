@@ -9,3 +9,6 @@
 
 ### DGL
 + {Wang19} Minjie Wang, Lingfan Yu, Da Zheng, Quan Gan, Yu Gai, Zihao Ye, Mufei Li, Jinjing Zhou, Qi Huang, Chao Ma, Ziyue Huang, Qipeng Guo, Hao Zhang, Haibin Lin, Junbo Zhao, Jinyang Li, Alexander Smola, Zheng Zhang. [Deep Graph Library: Towards Efficient And Scalable Deep Learning On Graphs](https://github.com/ICYPOLE/Reading/blob/master/Open%20Graph%20Libraries/deep_graph_learning.pdf). Workshop paper at ICLR 2019
+
+### GraSPy
++ {Chung19} Jaewon Chung1, Benjamin D. Pedigo, Eric W. Bridgeford, Bijan K. Varjavand, Hayden S. Helm, Joshua T. Vogelstein. [GraSPy: Graph Statistics in Python](https://github.com/ICYPOLE/Reading/blob/master/Open%20Graph%20Libraries/GraSPy.pdf). Journal of Machine Learning Research 20 (2019) 1-7
